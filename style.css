@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    background-color: #1c232b8f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+}
+/*
+    #1c232b  - main bg color
+    #10b981  or  #10b981  - text acient green
+    #202b36  - password display
+    #9ca3af  - muted subtext
+
+    color: rgb(24, 182, 37);
+*/
+.container{
+    border: 1px solid black;
+    width: 500px;
+    height: 500px;
+    border-radius: 15px;
+    background-color: #1c232b;
+    box-shadow: 0 0 8px white;
+    padding: 100px;
+}
+
+
+#title-highlight {
+    color: #06ffac;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 100;
+    color: rgba(255, 255, 255, 0.555);
+}
+
+#generate-passwords {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    width: 170px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#generate-passwords:hover {
+    background-color: #10b981e0;
+    border: 1px solid white;
+    box-shadow: 0 0 3px white;
+}
+
+hr {
+    border: 1px solid rgba(255, 255, 255, 0.055);
+}
+
+h5 { 
+    font-size: 12px;
+    font-weight: 100;
+    color: rgba(255, 255, 255, 0.479);
+}
+.buttons-copy {
+    display: flex;
+    justify-content: space-between;
+}
+
+#random-password-1, #random-password-2 { 
+    cursor: pointer;
+    background-color: #202b36;
+    border: none;
+    padding: 10px;
+    width: 240px;
+    height: 50px;
+    border-radius: 10px;
+
+    color: #10b981;
+    font-size: 17px;
+    font-weight: lighter;
+}
+
+#random-password-1:hover, #random-password-2:hover {
+    border: 1px solid rgba(255, 255, 255, 0.144);
+}
+
+#message {
+    font-size: 9px;
+    color: rgba(255, 255, 255, 0.363);
+    text-align: center;
+}
